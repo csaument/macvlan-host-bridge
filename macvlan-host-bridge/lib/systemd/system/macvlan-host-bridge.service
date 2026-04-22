@@ -1,0 +1,12 @@
+[Unit]
+Description=Macvlan Host Bridge Setup
+After=network.target
+
+[Service]
+Type=oneshot
+ExecStart=/usr/lib/macvlan-host-bridge/setup.sh create
+ExecStop=/usr/lib/macvlan-host-bridge/setup.sh destroy
+RemainAfterExit=true
+
+[Install]
+WantedBy=multi-user.target

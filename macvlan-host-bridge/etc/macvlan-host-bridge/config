@@ -1,0 +1,5 @@
+PARENT_IF=eth0
+MACVLAN_IF=macvlan-host
+BRIDGE_IF=macvlan-br0
+SUBNET=192.168.1.0/24
+HOST_IP=192.168.1.10/24

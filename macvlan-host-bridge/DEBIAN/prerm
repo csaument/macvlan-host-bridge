@@ -1,0 +1,4 @@
+#!/bin/sh
+set -e
+systemctl stop macvlan-host-bridge.service || true
+systemctl disable macvlan-host-bridge.service || true

@@ -1,0 +1,6 @@
+#!/bin/sh
+set -e
+systemctl daemon-reexec || true
+systemctl daemon-reload
+systemctl enable macvlan-host-bridge.service
+systemctl start macvlan-host-bridge.service

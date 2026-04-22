@@ -1,0 +1,7 @@
+Package: macvlan-host-bridge
+Version: 0.1.0
+Section: net
+Priority: optional
+Architecture: all
+Maintainer: csaument@gmail.com
+Description: Configure host access to Docker macvlan networks
