@@ -1,0 +1,23 @@
+# Build artifacts
+*.deb
+*.build
+*.changes
+*.tar.*
+*.dsc
+
+# Temp / staging
+build/
+dist/
+tmp/
+*.log
+
+# OS / editor
+.DS_Store
+Thumbs.db
+*.swp
+*.swo
+.vscode/
+.idea/
+
+# Shell
+*.sh~
